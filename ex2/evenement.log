@@ -1,0 +1,6 @@
+2025-12-02 16:00:29,556 - INFO - SUCCÈS: Réservation #07e48e47 confirmée pour Alice (2 places).
+2025-12-02 16:00:29,556 - ERROR - Tentative de réservation avec nom vide/invalide.
+2025-12-02 16:00:29,556 - ERROR - Nombre de places invalide (-3) pour Bob.
+2025-12-02 16:00:29,556 - INFO - SUCCÈS: Réservation #71950d7a confirmée pour Charlie (2 places).
+2025-12-02 16:00:29,556 - WARNING - Capacité dépassée pour David (demandé: 2, reste: 1).
+2025-12-02 16:00:29,556 - INFO - FILE D'ATTENTE: David a été ajouté en liste d'attente.

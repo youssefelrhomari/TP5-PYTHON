@@ -1,0 +1,2 @@
+2025-12-02 15:53:46,456 - ERROR - Échec transaction (Alice) : Retrait impossible. Solde: 100€, Demandé: 150€
+2025-12-02 15:53:46,462 - ERROR - Tentative de fraude (Alice) : Le montant ne peut pas être négatif ou nul (-50€).
